@@ -1,3 +1,3 @@
-pin - pin PIO (rD0 - rD53 and rA0 - rA11)
+pin - pin PIO (rD0 - rD53 and rDA0 - rDA11)
 
 return - byte (0 - 1)

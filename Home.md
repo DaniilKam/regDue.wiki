@@ -1,10 +1,10 @@
 Similar functions to standard:
 
-pinMode = regPinMode
+pinMode - regPinMode
 
-digitalWrite = regDigitalWrite
+digitalWrite - regDigitalWrite
 
-digitalRead = regDigitalRead
+digitalRead - regDigitalRead
 
-analogRead = regAnalogRead
+analogRead - regAnalogRead
 

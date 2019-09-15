@@ -8,3 +8,4 @@ digitalRead - regDigitalRead
 
 analogRead - regAnalogRead
 
+analogWrite - regAnalogWrite

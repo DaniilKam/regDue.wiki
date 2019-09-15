@@ -8,4 +8,4 @@ digitalRead - regDigitalRead
 
 analogRead - regAnalogRead
 
-analogWrite - regAnalogWrite
+analogWrite (DAC) - regAnalogWriteDAC
